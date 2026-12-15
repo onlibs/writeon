@@ -1,12 +1,23 @@
 ---
-source: 7e9da6f1
+source: 69eb3407
 ---
 
 # O'z extension'ingiz
 
-Extension (kengaytma) `defineExtension()` bilan yasalgan fabrika funksiyadir. Quyidagisi command, tezkor tugma va Markdown uslubidagi input rule bilan birga highlight (ajratib ko'rsatish) mark'ini qo'shadi:
+Extension (kengaytma) ichki o'rnatilganlarida yo'q narsani qo'shadi: yangi turdagi matn, yangi blok, tezkor tugma, qandaydir xatti-harakat. U `defineExtension()` bilan yasalgan fabrika funksiyadir.
 
-<<< @/snippets/l10n/uz/custom-extension.ts
+Quyidagisi klaviatura tugmalari (<kbd>Ctrl+S</kbd>) uchun `kbd` mark'ini command, tezkor tugma va Markdown uslubidagi input rule bilan birga qo'shadi. Pastda sinab ko'ring: so'zni belgilab **Key**'ni bosing yoki `++Esc++` deb yozing:
+
+<Demo name="custom-extension">
+
+<<< @/snippets/l10n/uz/demo-custom-extension.ts
+
+</Demo>
+
+- **Mark** — matnning bir qismidagi uslub, masalan qalin yozuv yoki havola. HTML'da u o'sha matnni o'rab turgan element, bu yerda `<kbd>`: `toDOM` uni yozadi, `parseDOM` esa yuklangan yoki joylangan (paste) HTML'dan qaytib o'qiydi.
+- **Command** iloji bo'lsa hujjatni o'zgartiradi va uddalagan-uddalamaganini qaytaradi. ProseMirror'dagi `toggleMark()` belgilangan joyga mark qo'yadi yoki olib tashlaydi; `editor.can()` hech narsani o'zgartirmasdan so'raydi, tugma qachon `disabled` bo'lishini shundan biladi.
+- **Input rule** yozilayotgan matnni kuzatadi. Kursordan oldingi matn regular expression'ga mos kelsa, `markInputRule()` unga mark qo'yadi va `++`'larni olib tashlaydi. U ikki guruhni o'qiydi: butun `++…++` va ichidagi matn.
+- **Brauzer band qilmagan tezkor tugmani tanlang.** `Mod-Alt-k` ("key"dagi k) Mac'dagi Firefox'da konsolni ochadi, sahifa buni to'xtata olmaydi. `Mod` Apple'da Cmd, boshqa joyda Ctrl.
 
 Extension qismlari:
 
@@ -24,7 +35,7 @@ Extension qismlari:
 Esda tuting:
 
 - **Uni serverga ham qo'shing**, aks holda `validate()` yangi mark'ni noma'lum deb olib tashlaydi.
-- Command'lar xuddi ichki o'rnatilganlari kabi command qaytaradigan fabrikalardir, shuning uchun `editor.run(toggleHighlight())` va `editor.can(toggleHighlight())` bir xil o'qiladi.
+- Command'lar xuddi ichki o'rnatilganlari kabi command qaytaradigan fabrikalardir, shuning uchun `editor.run(toggleKbd())` va `editor.can(toggleKbd())` bir xil o'qiladi.
 - Node yoki mark'i bor extension `createEditor()`'ga berilishi shart. `editor.extend()` faqat xatti-harakat qo'shadi; buning uchun extension'ni `@writeon/advanced` qilganidek schema qismi va xatti-harakat qismiga ajrating.
 
 ## Mavjud node'ga atribut
