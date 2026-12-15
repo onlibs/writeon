@@ -1,5 +1,5 @@
 ---
-source: 698802f4
+source: 81ba3759
 ---
 
 # Свои блоки
@@ -10,11 +10,17 @@ source: 698802f4
 API `@writeon/advanced/embed` ещё может измениться в минорном релизе (см. [Стабильность](../guide/stability)). Сохранённые блоки загружаются в любом случае.
 :::
 
-<<< @/snippets/l10n/ru/embeds.ts
+Попробуйте ниже: нажмите **Insert products** или щёлкните по блоку, чтобы выделить его, измените **How many** и нажмите **Change selected**. Под редактором — тот же документ так, как его показывает ваша страница: на месте блока список.
+
+<Demo name="custom-blocks">
+
+<<< @/snippets/l10n/ru/demo-custom-blocks.ts
+
+</Demo>
 
 - **В документе хранится** `{ type: 'embed', attrs: { kind: 'product-list', props: { category: 'drills', limit: 8 } } }`. Пользователь не может испортить его набором текста: в редакторе это заглушка `[[Products]]`, которую можно выделить, переместить и удалить.
-- **Ваш фронтенд** находит блок по `kind` — в JSON или в HTML из `toHTML()`: `<div data-embed="product-list" data-props="{…}">[[Products]]</div>`. Замените этот элемент компонентом; текст `[[Products]]` — запасной вариант без JavaScript.
-- **Настройки** (`props`) — типизированные поля: `string`, `number` (с `min`, `max`, `integer`), `boolean` и `enum` (фиксированные `options`), каждое `required` или с `default`. `embedPropsError(kind, props)` объясняет, что не так, — для вашей формы.
+- **Ваш фронтенд** находит блок по `kind` — в JSON или в HTML из `toHTML()`: `<div data-embed="product-list" data-props="{…}">[[Products]]</div>`. Замените этот элемент компонентом (`renderPage()` в примере, с HTML, который сделал [`toSafeHTML()`](../guide/security#вывод-сохраненных-документов) на сервере); текст `[[Products]]` — запасной вариант без JavaScript. Стройте компонент из props через `textContent` или обычный рендеринг вашего фреймворка, но никогда не как HTML.
+- **Настройки** (`props`) — типизированные поля: `string`, `number` (с `min`, `max`, `integer`), `boolean` и `enum` (фиксированные `options`), каждое `required` или с `default`. `embedPropsError(kind, props)` объясняет, что не так, — для вашей формы: очистите **Category** в примере и нажмите **Insert products**. Пока props неверны, `insertEmbed()` и `updateEmbed()` возвращают `false` и ничего не меняют.
 - **На сервере** `validate()` удаляет блок, чей kind не настроен или чьи props ему не подходят (неизвестное поле, неверный тип, незаполненное обязательное поле). Props — всегда плоский объект простых значений.
 - **Markdown:** отдельной строкой `[[product-list {"category":"drills","limit":8}]]`, `fromMarkdown()` читает его обратно.
 - **UI:** `embedKinds(editor)` даёт список kind для меню, `selectedEmbed(editor)` — выбранный блок для формы настроек.
