@@ -1,5 +1,5 @@
 ---
-source: 82f1ce9c
+source: b2c49dbb
 ---
 
 # Другие фреймворки
@@ -28,7 +28,7 @@ source: 82f1ce9c
 
 </Demo>
 
-Примеры ниже собираются и тестируются в CI ([examples/svelte](https://github.com/writeon-editor/writeon/tree/main/examples/svelte), [examples/angular](https://github.com/writeon-editor/writeon/tree/main/examples/angular)).
+Примеры ниже собираются и тестируются в CI ([examples/svelte](https://github.com/onlibs/writeon/tree/main/examples/svelte), [examples/angular](https://github.com/onlibs/writeon/tree/main/examples/angular)).
 
 ## Svelte
 

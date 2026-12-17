@@ -19,7 +19,7 @@ export const sampleDoc: DocJSON = {
           marks: [
             {
               type: 'link',
-              attrs: { href: 'https://github.com/writeon-editor/writeon', title: null },
+              attrs: { href: 'https://github.com/onlibs/writeon', title: null },
             },
           ],
         },

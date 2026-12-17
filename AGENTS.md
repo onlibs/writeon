@@ -4,7 +4,7 @@ Instructions for AI coding agents (and people) working **on this repository**. F
 in an app, see `docs/guide/ai.md` instead.
 
 Writeon is a headless, accessible rich text editor on ProseMirror: a pnpm + TypeScript monorepo,
-published as `@writeon/*` on npm, docs at https://writeon.kamgapir.uz (VitePress, en/uz/ru).
+published as `@writeon/*` on npm, docs at https://writeon.onlibs.dev (VitePress, en/uz/ru).
 
 ## Layout
 
@@ -98,7 +98,7 @@ pnpm docs:dev
 publishing (OIDC)**, no token. A bot-made PR does not trigger CI: push an empty commit to
 `changeset-release/main`. A **new package** cannot be published by OIDC until it exists on npm:
 publish a `0.0.0` placeholder by hand, `npm trust github @writeon/<name> --repo
-writeon-editor/writeon --file release.yml --allow-publish -y`, then deprecate the placeholder.
+onlibs/writeon --file release.yml --allow-publish -y`, then deprecate the placeholder.
 New versions can take ~5 minutes to show on the registry. The workflow uses `changesets/action@v2`
 (v1 does not work with Changesets CLI v3).
 

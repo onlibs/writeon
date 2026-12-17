@@ -1,5 +1,5 @@
 ---
-source: 12fe764c
+source: 32afd56f
 ---
 
 # Barqarorlik
@@ -22,7 +22,7 @@ Versiya `major.minor.patch` ko'rinishida bo'ladi. `1.1.0`'dan keyingi reliz faqa
 
 ## Semver nimani qamraydi
 
-- **TypeScript API**: paket kirish nuqtalari (`@writeon/core`, `@writeon/advanced/schema`, …) eksport qiladigan hamma narsa. Repozitoriy uni [`api/`](https://github.com/writeon-editor/writeon/tree/main/api) ichida matn sifatida saqlaydi, uni o'zgartirgan pull request o'zgarishni o'sha yerda ko'rsatadi.
+- **TypeScript API**: paket kirish nuqtalari (`@writeon/core`, `@writeon/advanced/schema`, …) eksport qiladigan hamma narsa. Repozitoriy uni [`api/`](https://github.com/onlibs/writeon/tree/main/api) ichida matn sifatida saqlaydi, uni o'zgartirgan pull request o'zgarishni o'sha yerda ko'rsatadi.
 - **Hujjat formati**: `DocJSON`, node, mark va atribut nomlari va har bir qiymatning ma'nosi.
 - **`toHTML()` va `toSafeHTML()` HTML'i**: ular hujjat uchun yozadigan elementlar, atributlar va klasslar. Minor reliz atribut qo'shishi mumkin, olib tashlamaydi va nomini o'zgartirmaydi. `fromHTML()` har bir oldingi 1.x yozganini o'qiydi.
 - **Kit'ning stil ilgaklari**: `--writeon-*` CSS o'zgaruvchilari, `.writeon-root`, `.writeon-content` va `data-theme`.

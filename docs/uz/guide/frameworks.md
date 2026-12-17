@@ -1,5 +1,5 @@
 ---
-source: 82f1ce9c
+source: b2c49dbb
 ---
 
 # Boshqa framework'lar
@@ -28,7 +28,7 @@ Har qanday framework'da har bir komponent shu qadamlardan o'tadi (uning *hayot s
 
 </Demo>
 
-Quyidagi misollar CI'da build qilinadi va sinovdan o'tadi ([examples/svelte](https://github.com/writeon-editor/writeon/tree/main/examples/svelte), [examples/angular](https://github.com/writeon-editor/writeon/tree/main/examples/angular)).
+Quyidagi misollar CI'da build qilinadi va sinovdan o'tadi ([examples/svelte](https://github.com/onlibs/writeon/tree/main/examples/svelte), [examples/angular](https://github.com/onlibs/writeon/tree/main/examples/angular)).
 
 ## Svelte
 
