@@ -1,5 +1,17 @@
 # @writeon/element
 
+## 1.1.1
+
+### Patch Changes
+
+- d47ae42: The repository moved to https://github.com/onlibs/writeon and the documentation to https://writeon.onlibs.dev. Package names and the API did not change.
+- Updated dependencies [d47ae42]
+  - @writeon/advanced@1.1.1
+  - @writeon/core@1.1.1
+  - @writeon/html@1.1.1
+  - @writeon/kit@1.1.1
+  - @writeon/ui@1.1.1
+
 ## 1.1.0
 
 ### Patch Changes
