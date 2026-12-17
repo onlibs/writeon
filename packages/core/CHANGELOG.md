@@ -1,5 +1,11 @@
 # @writeon/core
 
+## 1.1.1
+
+### Patch Changes
+
+- d47ae42: The repository moved to https://github.com/onlibs/writeon and the documentation to https://writeon.onlibs.dev. Package names and the API did not change.
+
 ## 1.1.0
 
 ### Minor Changes
