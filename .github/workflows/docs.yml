@@ -35,7 +35,9 @@ jobs:
       - run: pnpm install --frozen-lockfile
 
       - name: Build
-        run: pnpm docs:build
+        # The docs import the packages' styles from dist, so build those first:
+        # "docs..." is the docs and every package they depend on, in order.
+        run: pnpm --filter "docs..." build
 
       - name: Custom domain from brand.json
         run: node -e "console.log(new URL(require('./brand.json').docs).host)" > docs/.vitepress/dist/CNAME
