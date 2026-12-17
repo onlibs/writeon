@@ -16,7 +16,7 @@ import { join, resolve } from 'node:path'
 
 const docs = resolve(import.meta.dirname, '..')
 const packages = resolve(docs, '..', 'packages')
-const repo = 'https://github.com/writeon-editor/writeon'
+const repo = 'https://github.com/onlibs/writeon'
 
 const text = {
   en: {

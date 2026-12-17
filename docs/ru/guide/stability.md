@@ -1,5 +1,5 @@
 ---
-source: 12fe764c
+source: 32afd56f
 ---
 
 # Стабильность
@@ -22,7 +22,7 @@ source: 12fe764c
 
 ## Что покрывает semver
 
-- **API на TypeScript**: всё, что экспортируют точки входа пакетов (`@writeon/core`, `@writeon/advanced/schema`, …). Репозиторий хранит его текстом в [`api/`](https://github.com/writeon-editor/writeon/tree/main/api), и pull request, который его меняет, показывает изменение там.
+- **API на TypeScript**: всё, что экспортируют точки входа пакетов (`@writeon/core`, `@writeon/advanced/schema`, …). Репозиторий хранит его текстом в [`api/`](https://github.com/onlibs/writeon/tree/main/api), и pull request, который его меняет, показывает изменение там.
 - **Формат документа**: `DocJSON`, имена узлов, меток и атрибутов и смысл каждого значения.
 - **HTML из `toHTML()` и `toSafeHTML()`**: элементы, атрибуты и классы, которые они пишут для документа. Минорный релиз может добавить атрибут, но не удалить и не переименовать. `fromHTML()` читает то, что записала любая более ранняя 1.x.
 - **Точки стилизации kit**: CSS-переменные `--writeon-*`, `.writeon-root`, `.writeon-content` и `data-theme`.

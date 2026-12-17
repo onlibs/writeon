@@ -7,12 +7,12 @@
 
 Framework-agnostic, headless, accessible rich text editor built on ProseMirror.
 
-[Documentation](https://writeon.kamgapir.uz) · [npm](https://www.npmjs.com/org/writeon)
+[Documentation](https://writeon.onlibs.dev) · [npm](https://www.npmjs.com/org/writeon)
 
-> **Status:** stable, 1.0. Semantic versioning as described on the [Stability](https://writeon.kamgapir.uz/guide/stability) page; coming from 0.x, see [Upgrading to 1.0](https://writeon.kamgapir.uz/guide/upgrade-1). Every change: [Releases](https://writeon.kamgapir.uz/releases).
+> **Status:** stable, 1.0. Semantic versioning as described on the [Stability](https://writeon.onlibs.dev/guide/stability) page; coming from 0.x, see [Upgrading to 1.0](https://writeon.onlibs.dev/guide/upgrade-1). Every change: [Releases](https://writeon.onlibs.dev/releases).
 
 - **Headless** — no styles imposed; bring your own UI or use a kit.
-- **Framework-agnostic** — plain TypeScript core with thin React and Vue adapters; [Svelte, Angular and others](https://writeon.kamgapir.uz/guide/frameworks) need no adapter; [`<writeon-editor>`](https://writeon.kamgapir.uz/guide/element) is a form-ready web component for Blade, Twig and plain HTML.
+- **Framework-agnostic** — plain TypeScript core with thin React and Vue adapters; [Svelte, Angular and others](https://writeon.onlibs.dev/guide/frameworks) need no adapter; [`<writeon-editor>`](https://writeon.onlibs.dev/guide/element) is a form-ready web component for Blade, Twig and plain HTML.
 - **Accessible** — WCAG 2.2 AA is a design goal, not an afterthought.
 - **Small** — tree-shakable functions; advanced features load lazily.
 - **Safe** — `@writeon/server` validates and sanitizes documents on the backend.

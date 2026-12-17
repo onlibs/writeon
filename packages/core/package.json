@@ -6,12 +6,12 @@
   "author": "Ma'ruf Sheraliyev (https://github.com/mfs1011)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/writeon-editor/writeon.git",
+    "url": "git+https://github.com/onlibs/writeon.git",
     "directory": "packages/core"
   },
-  "homepage": "https://writeon.kamgapir.uz",
+  "homepage": "https://writeon.onlibs.dev",
   "bugs": {
-    "url": "https://github.com/writeon-editor/writeon/issues"
+    "url": "https://github.com/onlibs/writeon/issues"
   },
   "keywords": [
     "editor",

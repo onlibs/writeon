@@ -31,7 +31,7 @@ const ourVideos = defineVideoProvider({
   // Recognises /videos/1.mp4, with or without the site's address.
   fromUrl: (url) =>
     url.match(
-      /^(?:https:\/\/writeon\.kamgapir\.uz)?\/videos\/(\d{1,12})\.mp4$/,
+      /^(?:https:\/\/writeon\.onlibs\.dev)?\/videos\/(\d{1,12})\.mp4$/,
     )?.[1] ?? null,
   // The file and its poster, made from the id by your code.
   src: (id) => `/videos/${id}.mp4`,

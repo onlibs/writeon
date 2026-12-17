@@ -1,8 +1,8 @@
 {
   "name": "Writeon",
   "slug": "writeon",
-  "repository": "writeon-editor/writeon",
-  "docs": "https://writeon.kamgapir.uz",
+  "repository": "onlibs/writeon",
+  "docs": "https://writeon.onlibs.dev",
   "previous": [
     {
       "name": "mfsv-rte",

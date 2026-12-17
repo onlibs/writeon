@@ -28,7 +28,7 @@ These are the steps every component goes through in any framework (its *lifecycl
 
 </Demo>
 
-The examples below are built and tested in CI ([examples/svelte](https://github.com/writeon-editor/writeon/tree/main/examples/svelte), [examples/angular](https://github.com/writeon-editor/writeon/tree/main/examples/angular)).
+The examples below are built and tested in CI ([examples/svelte](https://github.com/onlibs/writeon/tree/main/examples/svelte), [examples/angular](https://github.com/onlibs/writeon/tree/main/examples/angular)).
 
 ## Svelte
 
