@@ -3,6 +3,11 @@ import { type DefaultTheme, defineConfig, postcssIsolateStyles } from 'vitepress
 import brand from '../../brand.json'
 import pages from './pages.json'
 
+/** The version on npm: every package of the project has the same one. */
+const version: string = JSON.parse(
+  readFileSync(new URL('../../packages/core/package.json', import.meta.url), 'utf8'),
+).version
+
 /**
  * Sidebar of the generated API reference (docs/scripts/api.mjs, run before
  * `dev` and `build`). Empty when the reference has not been generated.
@@ -142,6 +147,14 @@ function themeFor(lang: Lang): DefaultTheme.Config {
       { text: t.recipes, link: `${base}/recipes/upload-s3` },
       { text: t.api, link: `${base}/api/` },
       { text: t.releases, link: `${base}/releases` },
+      {
+        text: `v${version}`,
+        items: [
+          { text: t.pages['whats-new'], link: `${base}/guide/whats-new` },
+          { text: 'npm', link: `https://www.npmjs.com/org/${brand.slug}` },
+          { text: 'GitHub', link: `https://github.com/${brand.repository}/releases` },
+        ],
+      },
     ],
     sidebar: withApi(lang, [
       {
